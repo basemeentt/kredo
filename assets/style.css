@@ -300,3 +300,25 @@ nav a,
     transition: none;
   }
 }
+
+/* Keep the full warning readable at the end of the page. */
+.legal-warning {
+  display: flex;
+  align-items: center;
+  min-height: var(--legal-warning-height, 22rem);
+}
+.legal-warning .wrap {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+.legal-warning p {
+  font-size: 18px;
+}
+@media (max-width: 1020px) {
+  footer {
+    padding-bottom: 24px;
+  }
+  .legal-warning .wrap {
+    padding-bottom: calc(104px + env(safe-area-inset-bottom));
+  }
+}
